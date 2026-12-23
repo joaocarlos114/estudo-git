@@ -10,4 +10,4 @@ Repositório criado para praticar os comandos do Git e do GitHub.
 
 ## Nova funcionalidade
 
-Praticando Pull Requests no GitHub.
+Aprendendo Git e GitHub na prática.
