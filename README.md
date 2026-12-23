@@ -7,3 +7,7 @@ Repositório criado para praticar os comandos do Git e do GitHub.
 - git add
 - git commit
 - git push
+
+## Nova funcionalidade
+
+Praticando Pull Requests no GitHub.
