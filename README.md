@@ -11,3 +11,4 @@ Repositório criado para praticar os comandos do Git e do GitHub.
 ## Nova funcionalidade
 
 Aprendendo Git e GitHub na prática.
+Praticando resolução de conflitos no Git.
